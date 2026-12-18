@@ -1,26 +1,24 @@
-<img src="assets/popart.gif" alt="Animated pop art portrait of Rajat Gautam in four changing colour sets" width="100%">
+<img src="assets/hero.svg" alt="Rajat Gautam. I build WordPress plugins and themes." width="100%">
 
-<img src="assets/banner.svg" alt="Rajat Gautam. I build WordPress plugins at ThemeGrill." width="100%">
+I'm a WordPress developer. I build the plugins and themes people use to create their websites: forms, online courses, page blocks, magazines, shops and ready-made sites.
 
-I work mostly on **[Everest Forms](https://github.com/themegrill/everest-forms)**, a drag and drop form builder for WordPress: payments, integrations, file uploads, notification emails and the form builder itself.
+### Projects I work on
 
-### What I work on
+<p align="center">
+<a href="https://wordpress.org/plugins/everest-forms/"><img src="assets/everest-forms.svg" alt="Everest Forms: form builder" width="32%"></a>
+<a href="https://wordpress.org/plugins/learning-management-system/"><img src="assets/masteriyo.svg" alt="Masteriyo: LMS and online courses" width="32%"></a>
+<a href="https://wordpress.org/plugins/blockart-blocks/"><img src="assets/blockart.svg" alt="BlockArt Blocks: blocks for the editor" width="32%"></a>
+<a href="https://wordpress.org/plugins/magazine-blocks/"><img src="assets/magazine-blocks.svg" alt="Magazine Blocks: news and magazine sites" width="32%"></a>
+<img src="assets/starter-templates.svg" alt="Starter Templates: ready-made demo sites" width="32%">
+<img src="assets/count.svg" alt="15+ plugins and themes worked on so far" width="32%">
+</p>
 
-| Project | What it is |
-|---|---|
-| **[Everest Forms](https://github.com/themegrill/everest-forms)** | Form builder plugin. My main project |
-| **[ThemeGrill Demo Importer](https://github.com/themegrill/themegrill-demo-importer)** | One-click demo import for ThemeGrill themes |
-| **[ColorMag](https://github.com/themegrill/colormag)** · **[eStore](https://github.com/themegrill/estore)** · **[Spacious](https://github.com/themegrill/spacious)** · **[Himalayas](https://github.com/themegrill/himalayas)** | WordPress themes I fix and contribute to |
+### And the themes
 
-### In numbers
-
-- **[100+ merged pull requests](https://github.com/search?q=author%3Arajatgautam755421+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)** in public repositories
-- **[350+ commits](https://github.com/themegrill/everest-forms/commits?author=rajatgautam755421)** to Everest Forms
+<img src="assets/themes.svg" alt="ColorMag, Zakra, Spacious, Flash, eStore, Himalayas, Radiate, Accelerate, Ample and Cenote" width="100%">
 
 ### How I work
 
 - Reproduce the bug first, then fix the cause, not the symptom.
 - Keep the change small, and check everything that calls the code I touched.
 - Write it up so a reviewer can follow it in one read.
-
-📍 Jhapa, Nepal
