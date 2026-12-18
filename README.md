@@ -2,20 +2,21 @@
 
 I'm a WordPress developer. I build the plugins and themes people use to create their websites: forms, online courses, page blocks, magazines, shops and ready-made sites.
 
-### Projects I work on
+### What I work with
 
 <p align="center">
-<a href="https://wordpress.org/plugins/everest-forms/"><img src="assets/everest-forms.svg" alt="Everest Forms: form builder" width="32%"></a>
-<a href="https://wordpress.org/plugins/learning-management-system/"><img src="assets/masteriyo.svg" alt="Masteriyo: LMS and online courses" width="32%"></a>
-<a href="https://wordpress.org/plugins/blockart-blocks/"><img src="assets/blockart.svg" alt="BlockArt Blocks: blocks for the editor" width="32%"></a>
-<a href="https://wordpress.org/plugins/magazine-blocks/"><img src="assets/magazine-blocks.svg" alt="Magazine Blocks: news and magazine sites" width="32%"></a>
-<img src="assets/starter-templates.svg" alt="Starter Templates: ready-made demo sites" width="32%">
+<img src="assets/wordpress.svg" alt="WordPress: plugins, themes and blocks" width="32%">
+<img src="assets/php.svg" alt="PHP: where most of my code lives" width="32%">
+<img src="assets/javascript.svg" alt="JavaScript: interactive interfaces" width="32%">
+<img src="assets/typescript.svg" alt="TypeScript: code that explains itself" width="32%">
+<img src="assets/react.svg" alt="React: builders and dashboards" width="32%">
+<img src="assets/nextjs.svg" alt="Next.js: full web apps" width="32%">
+<img src="assets/nodejs.svg" alt="Node.js: APIs and tools" width="32%">
+<img src="assets/ai.svg" alt="AI: AI features and MCP" width="32%">
 <img src="assets/count.svg" alt="15+ plugins and themes worked on so far" width="32%">
 </p>
 
-### And the themes
-
-<img src="assets/themes.svg" alt="ColorMag, Zakra, Spacious, Flash, eStore, Himalayas, Radiate, Accelerate, Ample and Cenote" width="100%">
+<img src="assets/toolbox.svg" alt="Also: Gutenberg, WooCommerce, REST API, MySQL, MCP, SCSS, webpack and Git" width="100%">
 
 ### How I work
 
