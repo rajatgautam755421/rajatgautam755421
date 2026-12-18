@@ -1,3 +1,5 @@
+<img src="assets/popart.gif" alt="Animated pop art portrait of Rajat Gautam in four changing colour sets" width="100%">
+
 <img src="assets/banner.svg" alt="Rajat Gautam. I build WordPress plugins at ThemeGrill." width="100%">
 
 I work mostly on **[Everest Forms](https://github.com/themegrill/everest-forms)**, a drag and drop form builder for WordPress: payments, integrations, file uploads, notification emails and the form builder itself.
